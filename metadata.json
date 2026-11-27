@@ -1,0 +1,6 @@
+{
+  "name": "CampusCare",
+  "description": "Real-Time Campus Complaint & Support System — Report. Track. Resolve.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
